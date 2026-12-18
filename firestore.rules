@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    // V1: acesso interno apenas a usuários criados manualmente no Firebase Authentication.
+    // Não habilite cadastro público. Para equipe com permissões diferentes, adicione papéis.
+    match /{document=**} {
+      allow read, write: if signedIn();
+    }
+  }
+}

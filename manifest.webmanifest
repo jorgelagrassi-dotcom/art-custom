@@ -1,0 +1,9 @@
+{
+  "name": "ART CUSTOM - CONTROLE DE PEDIDOS",
+  "short_name": "ART CUSTOM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F3F7F8",
+  "theme_color": "#123B46",
+  "icons": []
+}

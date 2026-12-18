@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123B46">
+<title>ART CUSTOM | PEDIDOS E PRODUÇÃO</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--petroleo:#123B46;--petroleo2:#1B5360;--laranja:#F28C28;--azul:#C9E8F2;--branco:#fff;--preto:#172126;--fundo:#F3F7F8;--cinza:#E9EFF1;--muted:#61747B;--borda:#D8E2E5;--verde:#26784F;--vermelho:#A93B2B}
+*{box-sizing:border-box}html{font-size:16px}body{margin:0;background:var(--fundo);color:var(--preto);font:15px/1.45 Arial,Helvetica,sans-serif;text-transform:uppercase}
+button,input,select,textarea{font:inherit}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;text-transform:uppercase;min-height:46px;cursor:pointer}
+header{background:var(--petroleo);color:#fff;padding:16px max(16px,calc((100% - 1100px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #0002}
+.logo{font-size:22px;font-weight:900;letter-spacing:1.5px}.logo small{display:block;color:var(--azul);font-size:10px;letter-spacing:2px}
+#userLabel{font-size:10px;color:var(--azul);max-width:45vw;overflow:hidden;text-overflow:ellipsis}
+main{max-width:1100px;margin:18px auto;padding:0 14px 90px}
+.panel{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:17px;margin:0 0 14px;box-shadow:0 3px 12px #123b460c}
+h1,h2,h3{color:var(--petroleo);margin:0 0 13px}h1{font-size:22px}h2{font-size:17px}h3{font-size:14px}
+.field{display:grid;gap:6px;margin-bottom:11px}.field label{font-size:11px;font-weight:900;color:var(--muted)}
+input,select,textarea{width:100%;border:1px solid var(--borda);border-radius:10px;padding:13px;background:#fff;color:var(--preto);text-transform:uppercase;min-height:46px}
+input[type=number]{text-transform:none}input[type=email],input[type=password]{text-transform:none}
+textarea{min-height:78px;resize:vertical}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.primary{background:var(--laranja);color:#182328}.dark{background:var(--petroleo);color:#fff}.pale{background:var(--azul);color:var(--petroleo)}.danger{background:#FBE8E4;color:var(--vermelho)}.success{background:#E4F3E9;color:var(--verde)}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}nav button{background:var(--azul);color:var(--petroleo);font-size:11px;padding:10px 5px;min-height:48px}nav button.active{background:var(--petroleo);color:#fff}
+.toolbar{display:flex;gap:8px;margin-bottom:14px}.toolbar input{flex:1;min-width:0}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:13px;padding:14px}.card strong{display:block;color:var(--petroleo);font-size:16px;margin-bottom:4px}
+.muted{color:var(--muted);font-size:12px}.tag{display:inline-block;background:var(--azul);color:var(--petroleo);padding:4px 9px;border-radius:20px;font-size:10px;font-weight:900}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.stat{background:var(--petroleo);color:#fff;padding:13px;border-radius:12px;min-width:0}.stat small{display:block;color:var(--azul);font-size:10px}.stat b{font-size:19px;overflow-wrap:anywhere}
+.hidden{display:none!important}.itemline{display:flex;gap:9px;align-items:center;padding:10px 0;border-bottom:1px solid var(--borda)}.itemline input{width:22px;min-height:22px;height:22px}.completed{opacity:.55;background:#F0F3F4}.completed .itemtitle{text-decoration:line-through}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 7px;border-bottom:1px solid var(--borda);font-size:12px}th{color:var(--muted)}
+.notice{background:#FFF4E8;border-left:4px solid var(--laranja);padding:11px;border-radius:8px;font-size:11px;margin-bottom:12px}
+#status{font-size:12px;color:var(--muted);margin-top:8px}.login{max-width:520px;margin:35px auto}
+.bottomnav{display:none}.empty{padding:14px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:680px){
+ header{padding:12px 14px}.logo{font-size:19px}main{margin:12px auto;padding:0 10px 95px}
+ .grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+ nav{display:none}.bottomnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:8;background:#fff;border-top:1px solid var(--borda);padding:7px 5px calc(7px + env(safe-area-inset-bottom));gap:4px;box-shadow:0 -3px 14px #0001}
+ .bottomnav button{background:transparent;color:var(--petroleo);font-size:9px;padding:7px 2px;min-height:44px;border-radius:8px}
+ .bottomnav button.active{background:var(--azul)}.toolbar{flex-direction:column}.toolbar button{width:100%}
+ .panel{padding:14px;border-radius:13px}.card{padding:13px}
+}
+</style>
+</head>
+<body>
+<header><div class="logo">ART CUSTOM<small>CONTROLE DE PEDIDOS E PRODUÇÃO</small></div><div style="text-align:right"><div id="userLabel">ACESSO INTERNO</div><button id="logoutBtn" class="pale hidden" style="padding:7px 10px;min-height:34px;font-size:10px">SAIR</button></div></header>
+<main>
+<section id="loginPanel" class="panel login">
+<h1>ACESSO AO SISTEMA</h1>
+<div class="notice">CRIE O USUÁRIO AUTORIZADO NO FIREBASE AUTHENTICATION. NÃO EXISTE CADASTRO PÚBLICO DE USUÁRIOS.</div>
+<div class="field"><label>E-MAIL</label><input id="email" type="email" autocomplete="username" placeholder="SEU E-MAIL"></div>
+<div class="field"><label>SENHA</label><input id="password" type="password" autocomplete="current-password" placeholder="SUA SENHA"></div>
+<button id="loginBtn" class="primary" style="width:100%">ENTRAR</button><div id="loginStatus" class="muted"></div>
+</section>
+<section id="app" class="hidden">
+<div class="toolbar"><input id="search" placeholder="PESQUISAR CLIENTE OU Nº DO MONUMENTO"><button class="primary" data-go="neworder">+ NOVO PEDIDO</button></div>
+<nav id="desktopNav">
+<button data-view="home" class="active">INÍCIO</button><button data-view="clients">CLIENTES</button><button data-view="products">PRODUTOS</button><button data-view="orders">PRODUÇÃO</button><button data-view="history">HISTÓRICO</button><button data-view="summary">RESUMO</button><button data-view="ranking">RANKING</button>
+</nav>
+<div id="views">
+<section id="view-home" class="view">
+<div class="panel"><div class="row"><h1>CLIENTES</h1><button class="dark" data-go="clients">CADASTRAR CLIENTE</button></div><div id="clientCards" class="cards"></div></div>
+<div class="panel"><h2>PEDIDOS EM PRODUÇÃO</h2><div id="homeOrders"></div></div>
+</section>
+<section id="view-clients" class="view hidden">
+<div class="panel"><h1>CADASTRO DE CLIENTES</h1><div class="grid">
+<div class="field"><label>NOME DO CLIENTE</label><input id="cName"></div><div class="field"><label>NOME DA CIDADE</label><input id="cCity"></div>
+<div class="field"><label>ESTABELECIMENTO COMERCIAL</label><input id="cBusiness"></div><div class="field"><label>NÚMERO DO MONUMENTO (ÚNICO)</label><input id="cMonument" type="number" min="1"></div>
+<div class="field"><label>TELEFONE PARA WHATSAPP</label><input id="cPhone" type="tel" placeholder="DDD + NÚMERO"></div></div>
+<div class="actions"><button id="saveClient" class="primary">SALVAR CLIENTE</button><button id="clearClient" class="pale">LIMPAR</button></div></div>
+<div class="panel"><h2>CLIENTES CADASTRADOS</h2><div id="clientsList" class="cards"></div></div>
+</section>
+<section id="view-products" class="view hidden">
+<div class="panel"><h1>CADASTRO DE PRODUTOS</h1><div class="grid"><div class="field"><label>NOME DO PRODUTO</label><input id="pName"></div><div class="field"><label>VALOR UNITÁRIO (R$)</label><input id="pPrice" type="number" min="0" step=".01"></div></div><button id="saveProduct" class="primary">SALVAR PRODUTO</button></div>
+<div class="panel"><h2>PRODUTOS CADASTRADOS</h2><div id="productsList"></div></div>
+</section>
+<section id="view-neworder" class="view hidden">
+<div class="panel"><h1>NOVA FICHA DE PEDIDO</h1><div class="grid"><div class="field"><label>CLIENTE</label><select id="oClient"></select></div><div class="field"><label>DATA DO PEDIDO</label><input id="oDate" type="date"></div></div>
+<h2>ADICIONAR PRODUTO</h2><div class="grid"><div class="field"><label>PRODUTO</label><select id="oProduct"></select></div><div class="field"><label>QUANTIDADE</label><input id="oQty" type="number" min="1" value="1"></div><div class="field"><label>VALOR UNITÁRIO NEGOCIADO (R$)</label><input id="oUnit" type="number" min="0" step=".01"></div></div>
+<button id="addItem" class="pale">ADICIONAR ITEM</button><div id="draftItems"></div><div class="field" style="margin-top:12px"><label>FORMA / CONDIÇÃO DE PAGAMENTO</label><input id="oTerms" placeholder="EX.: À VISTA, 12 PARCELAS, ENTRADA + SALDO"></div><div class="field"><label>OBSERVAÇÕES</label><textarea id="oNotes"></textarea></div>
+<div class="row"><b>TOTAL DO PEDIDO: <span id="draftTotal">R$ 0,00</span></b><button id="saveOrder" class="primary">SALVAR FICHA</button></div></div>
+</section>
+<section id="view-orders" class="view hidden"><div class="panel"><h1>PRODUÇÃO EM ANDAMENTO</h1><div id="activeOrders"></div></div></section>
+<section id="view-history" class="view hidden"><div class="panel"><h1>HISTÓRICO DE PEDIDOS</h1><div id="archivedOrders"></div></div></section>
+<section id="view-summary" class="view hidden"><div class="panel"><h1>RESUMO FINANCEIRO</h1><div class="grid"><div class="field"><label>DATA INICIAL</label><input id="sumStart" type="date"></div><div class="field"><label>DATA FINAL</label><input id="sumEnd" type="date"></div></div>
+<div class="stats"><div class="stat"><small>NEGOCIADO NOS PEDIDOS</small><b id="sumSales">R$ 0,00</b></div><div class="stat"><small>RECEBIDO NO PERÍODO</small><b id="sumReceived">R$ 0,00</b></div><div class="stat"><small>SALDO EM ABERTO</small><b id="sumDue">R$ 0,00</b></div><div class="stat"><small>FICHAS NO PERÍODO</small><b id="sumCount">0</b></div></div>
+<h2 style="margin-top:18px">REGISTRAR RECEBIMENTO</h2><div class="grid"><div class="field"><label>FICHA</label><select id="paymentOrder"></select></div><div class="field"><label>VALOR RECEBIDO (R$)</label><input id="paymentAmount" type="number" min=".01" step=".01"></div><div class="field"><label>DATA DO RECEBIMENTO</label><input id="paymentDate" type="date"></div><div class="field"><label>FORMA DE PAGAMENTO</label><select id="paymentMethod"><option>PIX</option><option>DINHEIRO</option><option>TRANSFERÊNCIA</option><option>CARTÃO</option><option>OUTRO</option></select></div></div><button id="savePayment" class="primary">REGISTRAR PAGAMENTO</button><div id="clientSummary" style="margin-top:18px"></div></div></section>
+<section id="view-ranking" class="view hidden"><div class="panel"><h1>RANKING DE PRODUTOS MAIS VENDIDOS</h1><div class="grid"><div class="field"><label>DATA INICIAL</label><input id="rankStart" type="date"></div><div class="field"><label>DATA FINAL</label><input id="rankEnd" type="date"></div></div><div id="rankingResults"></div></div></section>
+</div>
+</section>
+</main>
+<div id="mobileNav" class="bottomnav hidden"><button data-view="home" class="active">INÍCIO</button><button data-view="clients">CLIENTES</button><button data-view="products">PRODUTOS</button><button data-view="orders">PRODUÇÃO</button></div>
+<script type="module" src="app.js"></script>
+</body></html>
