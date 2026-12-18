@@ -33,3 +33,9 @@ O GitHub Pages publica a branch main na raiz do repositório art-custom.
 O site usa HTTPS. Os ícones e o manifesto estão preparados para instalação como aplicativo web.
 
 
+
+EDIÇÃO E EXCLUSÃO
+Clientes: edição de dados e exclusão bloqueada quando há fichas vinculadas.
+Produtos: edição de nome, valor e status; exclusão preserva os dados já registrados nas fichas.
+Produção: edição de cliente, data, produtos, quantidades, valores, conclusão, condições e observações; exclusão pede confirmação e remove recebimentos vinculados.
+
