@@ -18,8 +18,8 @@ DADOS
 - clients: clientes, com o número do monumento como ID único.
 - products: produtos e preço padrão.
 - orders: fichas, itens, produção e valores.
-- payments: recebimentos vinculados às fichas.
-- counters/orders: contador transacional de fichas.
+- payments: registros de recebimentos ligados aos pedidos.
+- counters/orders: contador sequencial de fichas.
 - admins: usuários autorizados.
 
 INSTALAÇÃO NO CELULAR
@@ -31,3 +31,5 @@ A conexão com a internet é necessária para usar o Firebase e acessar os dados
 PUBLICAÇÃO
 O GitHub Pages publica a branch main na raiz do repositório art-custom.
 O site usa HTTPS. Os ícones e o manifesto estão preparados para instalação como aplicativo web.
+
+
