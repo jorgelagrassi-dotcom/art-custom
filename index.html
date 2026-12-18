@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#123B46">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ART CUSTOM">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <title>ART CUSTOM | PEDIDOS E PRODUÇÃO</title>
 <link rel="manifest" href="manifest.webmanifest">
 <style>
@@ -34,8 +38,8 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 7px
 @media(max-width:680px){
  header{padding:12px 14px}.logo{font-size:19px}main{margin:12px auto;padding:0 10px 95px}
  .grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
- nav{display:none}.bottomnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:8;background:#fff;border-top:1px solid var(--borda);padding:7px 5px calc(7px + env(safe-area-inset-bottom));gap:4px;box-shadow:0 -3px 14px #0001}
- .bottomnav button{background:transparent;color:var(--petroleo);font-size:9px;padding:7px 2px;min-height:44px;border-radius:8px}
+ nav{display:none}.bottomnav{display:flex;overflow-x:auto;position:fixed;bottom:0;left:0;right:0;z-index:8;background:#fff;border-top:1px solid var(--borda);padding:7px 5px calc(7px + env(safe-area-inset-bottom));gap:4px;box-shadow:0 -3px 14px #0001}
+ .bottomnav button{flex:0 0 78px;background:transparent;color:var(--petroleo);font-size:9px;padding:7px 2px;min-height:44px;border-radius:8px}
  .bottomnav button.active{background:var(--azul)}.toolbar{flex-direction:column}.toolbar button{width:100%}
  .panel{padding:14px;border-radius:13px}.card{padding:13px}
 }
@@ -88,6 +92,8 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 7px
 </div>
 </section>
 </main>
-<div id="mobileNav" class="bottomnav hidden"><button data-view="home" class="active">INÍCIO</button><button data-view="clients">CLIENTES</button><button data-view="products">PRODUTOS</button><button data-view="orders">PRODUÇÃO</button></div>
-<script type="module" src="app.js"></script>
+<div id="mobileNav" class="bottomnav hidden"><button data-view="home" class="active">INÍCIO</button><button data-view="clients">CLIENTES</button><button data-view="products">PRODUTOS</button><button data-view="orders">PRODUÇÃO</button><button data-view="history">HISTÓRICO</button><button data-view="summary">RESUMO</button><button data-view="ranking">RANKING</button></div>
+<script type="module" src="app.js?v=20261218-1"></script>
 </body></html>
+
+
